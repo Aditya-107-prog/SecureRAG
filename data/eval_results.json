@@ -1,0 +1,26 @@
+{
+  "results": {
+    "Basic RAG": {
+      "faithfulness": 0.08,
+      "answer_relevancy": 0.83,
+      "context_precision": 0.22
+    },
+    "Hybrid RAG": {
+      "faithfulness": 0.74,
+      "answer_relevancy": 0.93,
+      "context_precision": 0.28
+    },
+    "Hybrid + CRAG": {
+      "faithfulness": 0.76,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.34
+    }
+  },
+  "n_questions": 10,
+  "methodology": {
+    "generator": "Groq Llama 3.3 70B",
+    "faithfulness_judge": "Amazon Nova Micro (Bedrock)",
+    "relevancy_judge": "Amazon Nova Micro (Bedrock)",
+    "precision_method": "Rule-based CVE/MITRE entity matching"
+  }
+}

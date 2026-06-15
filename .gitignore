@@ -1,0 +1,14 @@
+.env
+data/raw/
+data/processed/
+data/chroma_db/
+data/bm25_cache/
+__pycache__/
+*.pyc
+.cache/
+venv/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

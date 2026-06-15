@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is CVE-2021-44228 and what product does it affect?",
+    "ground_truth": "CVE-2021-44228, known as Log4Shell, is a remote code execution vulnerability in Apache Log4j2. It allows attackers to execute arbitrary code via JNDI features that do not protect against attacker-controlled LDAP endpoints."
+  },
+  {
+    "question": "What is the required action for CVE-2021-26855?",
+    "ground_truth": "CVE-2021-26855 is a server-side request forgery vulnerability in Microsoft Exchange. The required action is to apply updates per vendor instructions immediately, as it is part of the ProxyLogon exploit chain."
+  },
+  {
+    "question": "Which Microsoft Exchange CVEs are part of the ProxyLogon exploit chain?",
+    "ground_truth": "The ProxyLogon exploit chain includes CVE-2021-26855, CVE-2021-26857, CVE-2021-26858, and CVE-2021-27065, all of which are Microsoft Exchange vulnerabilities."
+  },
+  {
+    "question": "What MITRE ATT&CK technique describes bypass of User Account Control?",
+    "ground_truth": "T1548.002 describes the Bypass User Account Control sub-technique under Abuse Elevation Control Mechanism (T1548), used by adversaries to elevate process privileges on Windows systems."
+  },
+  {
+    "question": "How do adversaries perform privilege escalation by exploiting software vulnerabilities?",
+    "ground_truth": "Adversaries use MITRE technique T1068 - Exploitation for Privilege Escalation, which involves exploiting software vulnerabilities in the OS or applications to gain higher-level permissions on Linux, macOS, Windows, and container environments."
+  },
+  {
+    "question": "What is CVE-2021-34527 and which vendor does it affect?",
+    "ground_truth": "CVE-2021-34527, known as PrintNightmare, is a remote code execution vulnerability in the Windows Print Spooler service by Microsoft, allowing attackers to execute arbitrary code with SYSTEM privileges."
+  },
+  {
+    "question": "What technique do adversaries use to maintain persistence via Windows services?",
+    "ground_truth": "Adversaries use T1543.003 - Create or Modify System Process: Windows Service to install malicious services that execute payloads during system startup, providing persistent access."
+  },
+  {
+    "question": "What is CVE-2019-0708 and why is it significant?",
+    "ground_truth": "CVE-2019-0708, known as BlueKeep, is a remote code execution vulnerability in Windows Remote Desktop Services. It is wormable, meaning it can spread without user interaction, making it especially dangerous."
+  },
+  {
+    "question": "What MITRE technique describes adversaries stealing credentials from web browsers?",
+    "ground_truth": "T1555.003 - Credentials from Password Stores: Credentials from Web Browsers describes adversaries acquiring credentials from web browser storage to gain access to accounts."
+  },
+  {
+    "question": "What is CVE-2022-30190 and what is it commonly called?",
+    "ground_truth": "CVE-2022-30190, known as Follina, is a remote code execution vulnerability in the Microsoft Support Diagnostic Tool (MSDT) that can be triggered via Office documents without macros."
+  },
+  {
+    "question": "What MITRE technique describes adversaries using PowerShell for execution?",
+    "ground_truth": "T1059.001 - Command and Scripting Interpreter: PowerShell describes adversaries using PowerShell to execute commands, scripts, and download/run malicious payloads on Windows systems."
+  },
+  {
+    "question": "What is CVE-2021-21985 and what product is affected?",
+    "ground_truth": "CVE-2021-21985 is a remote code execution vulnerability in VMware vCenter Server, caused by a lack of input validation in the Virtual SAN Health Check plugin."
+  },
+  {
+    "question": "What MITRE technique describes adversaries disabling security tools?",
+    "ground_truth": "T1562.001 - Impair Defenses: Disable or Modify Tools describes adversaries disabling or modifying security software such as antivirus or EDR tools to evade detection."
+  },
+  {
+    "question": "What is CVE-2021-40444?",
+    "ground_truth": "CVE-2021-40444 is a remote code execution vulnerability in Microsoft MSHTML (Trident) that can be exploited via malicious Office documents, allowing attackers to execute arbitrary code."
+  },
+  {
+    "question": "How do adversaries use spearphishing attachments as an initial access technique?",
+    "ground_truth": "Adversaries use T1566.001 - Phishing: Spearphishing Attachment to send targeted emails with malicious attachments that, when opened, execute malware and provide initial access to victim systems."
+  },
+  {
+    "question": "What is CVE-2020-1472 commonly known as?",
+    "ground_truth": "CVE-2020-1472 is known as Zerologon, a critical privilege escalation vulnerability in Microsoft Netlogon Remote Protocol that allows attackers to take over domain controllers."
+  },
+  {
+    "question": "What MITRE technique describes adversaries exfiltrating data over web services?",
+    "ground_truth": "T1567 - Exfiltration Over Web Service describes adversaries using legitimate web services like GitHub, Dropbox, or Google Drive to exfiltrate stolen data and blend with normal traffic."
+  },
+  {
+    "question": "What is CVE-2021-44228 remediation deadline according to CISA?",
+    "ground_truth": "CISA added CVE-2021-44228 to the KEV catalog and required federal agencies to remediate it by the specified due date. The required action is to apply updates per vendor instructions or remove affected assets from agency networks."
+  },
+  {
+    "question": "What MITRE technique describes adversaries establishing persistence via scheduled tasks?",
+    "ground_truth": "T1053.005 - Scheduled Task/Job: Scheduled Task describes adversaries creating scheduled tasks on Windows systems to execute malicious payloads repeatedly and maintain persistence."
+  },
+  {
+    "question": "What is CVE-2021-22986 and what vendor is affected?",
+    "ground_truth": "CVE-2021-22986 is a remote code execution vulnerability in F5 BIG-IP and BIG-IQ iControl REST API that allows unauthenticated attackers to execute arbitrary system commands."
+  }
+]

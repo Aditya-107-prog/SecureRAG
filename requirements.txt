@@ -1,0 +1,9 @@
+boto3
+requests
+python-dotenv
+chromadb
+sentence-transformers
+rank-bm25
+streamlit
+tqdm
+groq
