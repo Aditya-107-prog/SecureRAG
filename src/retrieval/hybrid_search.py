@@ -13,7 +13,6 @@ Zero LLM calls = zero cost.
 
 import json
 import os
-import pickle
 from rank_bm25 import BM25Okapi
 from src.retrieval.vector_store import get_vector_store
 
@@ -38,20 +37,21 @@ def load_chunks(filename: str) -> list[dict]:
 
 def build_bm25_index(chunks: list[dict], name: str) -> BM25Okapi:
     """Build or load cached BM25 index for a chunk set."""
-    cache_path = os.path.join(CACHE_DIR, f"{name}_bm25.pkl")
+    cache_path = os.path.join(CACHE_DIR, f"{name}_bm25.json")
 
     if os.path.exists(cache_path):
         print(f"  Loading cached BM25 index: {name}")
-        with open(cache_path, "rb") as f:
-            return pickle.load(f)
+        with open(cache_path, "r") as f:
+            tokenized = json.load(f)
+            return BM25Okapi(tokenized)
 
     print(f"  Building BM25 index: {name} ({len(chunks)} docs)...")
     # Tokenize by splitting on whitespace (simple but effective)
     tokenized = [doc["text"].lower().split() for doc in chunks]
     index = BM25Okapi(tokenized)
 
-    with open(cache_path, "wb") as f:
-        pickle.dump(index, f)
+    with open(cache_path, "w") as f:
+        json.dump(tokenized, f)
     print(f"  BM25 index cached → {cache_path}")
     return index
 
